@@ -1,4 +1,4 @@
-_To set up Airsim you can look at the README.md file in this repository as well as reference the Github repository and website for Airsim. _
+_To set up Airsim you can look at the README.md file in this repository as well as reference the Github repository and website for Airsim._
 
 # **Important Details Regarding Setting JSON File:**
 
